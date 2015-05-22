@@ -1,4 +1,3 @@
-# VaultKee Installation
 You can install VaultKee from source using the following steps:
 
 ## Ubuntu
