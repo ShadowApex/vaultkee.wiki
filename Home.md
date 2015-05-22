@@ -5,7 +5,7 @@ VaultKee is a Qt graphical frontend to [Vault](https://www.vaultproject.io/) tha
 * [Documentation](documentation)
   * [Getting Started](getting_started)
   * [Vault Server Installation](installing_vault)
-  * [VaultKee Installation](installing_vaultkee)
+  * [VaultKee Installation](Installing VaultKee)
   * [Creating a Binary](distribution)
 * [Code Reference](http://www.vaultkee.org)
 * [Contributing](contributing)
